@@ -46,6 +46,9 @@ Beta builds are **not code-signed yet**. A signing certificate costs money and b
 2. Click **Run anyway**.
 
 You can check the download is the one published here: it comes only from this repository's Releases page.
+
+[VirusTotal report for v1.0.0-beta.4](https://www.virustotal.com/gui/file/ed5f4a28072c412d7f318b2f5840bf9645099464978dfc7899e86d0f45617647) (2026-11-30): 1 of 67 vendors (SecureAge) flagged the installer; Microsoft, among others, detected nothing.
+
 ## Known issues (beta)
 
 - Long-duration (multi-hour) stability and some speaker models have not been tested yet.
