@@ -6,6 +6,8 @@ Wavehop is **free** (closed source). [Download the newest release](https://githu
 
 > **Beta.** Wavehop is in public beta. Expect rough edges and please report what you find (see below).
 
+![Wavehop playing to two speakers as a group](tray-menu.png)
+
 ## What it does
 
 - Streams all system audio to one or more AirPlay speakers (AirPlay 1 and AirPlay 2).
