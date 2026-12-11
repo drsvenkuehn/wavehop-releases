@@ -6,6 +6,14 @@
     <description>Most recent changes to Wavehop</description>
     <language>en</language>
     <item>
+      <title>Wavehop 1.0.0-beta.6</title>
+      <pubDate>Fri, 11 Dec 2026 20:20:31 +0000</pubDate>
+      <sparkle:version>1.0.0.6</sparkle:version>
+      <sparkle:shortVersionString>1.0.0-beta.6</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://github.com/drsvenkuehn/wavehop-releases/releases/tag/v1.0.0-beta.6</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/drsvenkuehn/wavehop-releases/releases/download/v1.0.0-beta.6/Wavehop-v1.0.0-beta.6-win64-setup.exe" length="2867140" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="MI0X1DLcncFPvNR3f7HSfI2VyPjzuraBDHUFtZ6F5VDBYdl7yyMHau6dRcZEEOvbRZiA5lm3ddsb6M308Rl2Bw==" sparkle:installerArguments="/S /UPGRADE" />
+    </item>
+    <item>
       <title>Wavehop 1.0.0-beta.5</title>
       <pubDate>Thu, 10 Dec 2026 20:02:41 +0000</pubDate>
       <sparkle:version>1.0.0.5</sparkle:version>
