@@ -2,7 +2,7 @@
 
 **Stream your Windows PC's sound to AirPlay speakers.** Wavehop lives in the system tray, captures what your PC plays and sends it to HomePods, AirPlay speakers and soundbars on your network, alone or as a synchronized multi-room group. No drivers, no virtual audio devices.
 
-### [⬇ Download Wavehop v1.0.0-beta.6 for Windows (64-bit)](https://github.com/drsvenkuehn/wavehop-releases/releases/download/v1.0.0-beta.6/Wavehop-v1.0.0-beta.6-win64-setup.exe)
+### [⬇ Download Wavehop v1.0.0-beta.7 for Windows (64-bit)](https://github.com/drsvenkuehn/wavehop-releases/releases/download/v1.0.0-beta.7/Wavehop-v1.0.0-beta.7-win64-setup.exe)
 
 Wavehop is **free** (closed source). [All releases](https://github.com/drsvenkuehn/wavehop-releases/releases) | [Buy me a coffee](https://buymeacoffee.com/drsvenkuehn)
 
@@ -36,7 +36,7 @@ Other AirPlay speakers should work but are untested. If yours works or fails, te
 
 ## Install
 
-1. Download [`Wavehop-v1.0.0-beta.6-win64-setup.exe`](https://github.com/drsvenkuehn/wavehop-releases/releases/download/v1.0.0-beta.6/Wavehop-v1.0.0-beta.6-win64-setup.exe).
+1. Download [`Wavehop-v1.0.0-beta.7-win64-setup.exe`](https://github.com/drsvenkuehn/wavehop-releases/releases/download/v1.0.0-beta.7/Wavehop-v1.0.0-beta.7-win64-setup.exe).
 2. Run it. Windows may show a SmartScreen warning, see below.
 3. Wavehop appears in the system tray (click the `^` if hidden). Click it and choose a speaker.
 
